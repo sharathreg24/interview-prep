@@ -5,3 +5,4 @@ Daily JavaScript/TypeScript interview prep by Sharath Kumar – concepts, code, 
 - [Day 2: Debounce vs Throttle](day-02-debounce-vs-throttle.md)
 - [Day 3: this in Arrow vs Regular Functions](day-03-this-arrow-vs-regular.md)
 - [Day 4: Closures](day-04-closures.md)
+- [Day 5: The Event Loop](day-05-event-loop.md)
