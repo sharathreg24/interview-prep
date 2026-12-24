@@ -6,3 +6,4 @@ Daily JavaScript/TypeScript interview prep by Sharath Kumar – concepts, code, 
 - [Day 3: this in Arrow vs Regular Functions](day-03-this-arrow-vs-regular.md)
 - [Day 4: Closures](day-04-closures.md)
 - [Day 5: The Event Loop](day-05-event-loop.md)
+- [Day 6: Prototypes and the Prototype Chain](day-06-prototypes-and-prototype-chain.md)
