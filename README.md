@@ -7,4 +7,6 @@ Daily JavaScript/TypeScript interview prep by Sharath Kumar – concepts, code, 
 - [Day 4: Closures](day-04-closures.md)
 - [Day 5: The Event Loop](day-05-event-loop.md)
 - [Day 6: Prototypes and the Prototype Chain](day-06-prototypes-and-prototype-chain.md)
-- Day 7: Equality, Coercion, and typeof Traps
+- [Day 7: Equality, Coercion, and typeof Traps](day-07-equality-coercion-and-typeof.md)
+- [Day 8: Promise.all vs Promise.allSettled](day-08-promise-all-vs-allsettled.md)
+- [Day 9: this in Arrow vs Regular Functions](day-09-this-in-arrow-vs-regular-function.md)
