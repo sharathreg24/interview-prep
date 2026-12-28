@@ -12,3 +12,4 @@ Daily JavaScript/TypeScript interview prep by Sharath Kumar – concepts, code, 
 - [Day 9: this in Arrow vs Regular Functions](day-09-this-in-arrow-vs-regular-function.md)
 - [Day 10: ES Modules vs CommonJS](day-10-esm-vs-commonjs-modules.md)
 - [Day 11: Memory and Garbage Collection](day-11-memory-and-garbage-collection.md)
+- [Day 12: TypeScript Generics](day-12-typescript-generics.md)
