@@ -19,3 +19,4 @@ Daily JavaScript/TypeScript interview prep by Sharath Kumar – concepts, code, 
 - [Day 16: TypeScript Strict Mode](day-16-typescript-strict-mode.md)
 - [Day 17: TypeScript Declaration Merging](day-17-typescript-declaration-merging.md)
 - [Day 18: Browser Rendering, Reflow and Repaint](day-18-browser-rendering-reflow-repaint.md)
+- [Day 19: Event Delegation and Bubbling](day-19-event-delegation-bubbling.md)
