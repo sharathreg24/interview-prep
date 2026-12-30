@@ -16,3 +16,4 @@ Daily JavaScript/TypeScript interview prep by Sharath Kumar – concepts, code, 
 - [Day 13: TypeScript Utility Types](day-13-typescript-utility-types.md)
 - [Day 14: TypeScript Discriminated Unions](day-14-typescript-discriminated-unions.md)
 - [Day 15: TypeScript Narrowing and Type Guards](day-15-typescript-narrowing-type-guards.md)
+- [Day 16: TypeScript Strict Mode](day-16-typescript-strict-mode.md)
