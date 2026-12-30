@@ -14,3 +14,4 @@ Daily JavaScript/TypeScript interview prep by Sharath Kumar – concepts, code, 
 - [Day 11: Memory and Garbage Collection](day-11-memory-and-garbage-collection.md)
 - [Day 12: TypeScript Generics](day-12-typescript-generics.md)
 - [Day 13: TypeScript Utility Types](day-13-typescript-utility-types.md)
+- [Day 14: TypeScript Discriminated Unions](day-14-typescript-discriminated-unions.md)
