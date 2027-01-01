@@ -21,3 +21,4 @@ Daily JavaScript/TypeScript interview prep by Sharath Kumar – concepts, code, 
 - [Day 18: Browser Rendering, Reflow and Repaint](day-18-browser-rendering-reflow-repaint.md)
 - [Day 19: Event Delegation and Bubbling](day-19-event-delegation-bubbling.md)
 - [Day 20: CORS and Preflight Requests](day-20-cors-and-preflight.md)
+- [Day 21: Browser Storage — localStorage vs sessionStorage vs Cookies vs IndexedDB](day-21-browser-storage.md)
