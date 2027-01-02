@@ -22,3 +22,4 @@ Daily JavaScript/TypeScript interview prep by Sharath Kumar – concepts, code, 
 - [Day 19: Event Delegation and Bubbling](day-19-event-delegation-bubbling.md)
 - [Day 20: CORS and Preflight Requests](day-20-cors-and-preflight.md)
 - [Day 21: Browser Storage — localStorage vs sessionStorage vs Cookies vs IndexedDB](day-21-browser-storage.md)
+- [Day 22: Service Workers](day-22-service-workers.md)
